@@ -23,23 +23,17 @@ journey:
   heading: What I did along the way
   intro: I'm happy to share what worked, and what I'd do differently.
   items:
-    - number: '5'
+    - number: "5"
       title: Research positions
       text: >-
         At UC Berkeley, UCLA, UC Irvine and more, including an NIH program.
         Research has paid me more than $4,500 so far.
-    - number: '3'
-      title: Academic honors
-      list:
-        - National Champion, USA National Biology Exam, Varsity Division
-        - International History Olympiad qualifier
-        - USA Biology Olympiad, Honorable Mention
-    - number: '4'
+    - number: "4"
       title: Club presidencies
       text: >-
         Model UN, the History Club, the Science Bowl team and the California
-        Scholarship Federation. I trained delegates and ran history tutoring
-        and olympiad practice.
+        Scholarship Federation. I trained delegates and ran history tutoring and
+        olympiad practice.
     - number: 400+
       title: Volunteer hours
       text: >-
@@ -50,7 +44,9 @@ help:
   heading: How I can help
   items:
     - title: College essays
-      text: I help your student find their story and give honest feedback. They do all the writing.
+      text: >-
+        I help your student find their story and give honest feedback. They do
+        all the writing.
     - title: Summer research
       text: Finding programs that fit, and putting together strong applications.
     - title: Tutoring
@@ -58,6 +54,6 @@ help:
 closing:
   heading: I'd love to be a helping hand
   text: >-
-    Start with a free 30-minute call. After that, a one-hour session is $60.
-    I'm flexible on length and what we work on, so feel free to ask.
+    Start with a free 30-minute call. After that, a one-hour session is $60. I'm
+    flexible on length and what we work on, so feel free to ask.
   button: Book a free call

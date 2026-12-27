@@ -7,6 +7,7 @@ nav:
   why: why me
   research: research
   services: services
+  tutoring: tutoring
   about: about
   language_switch: 中文
   button: free consultation
@@ -117,6 +118,45 @@ services:
       price: $120 for 3 sessions
     - name: Full cycle
       price: "[YOUR PRICE]"
+tutoring:
+  heading: Tutoring
+  intro: One-on-one help with college entrance tests and advanced high school courses, from someone who took the same exams recently. We work on the material and on how each exam is scored.
+  button: Ask about tutoring
+  scores:
+  - value: '35'
+    label: ACT® exam
+    note: 99th percentile
+  - value: '1520'
+    label: SAT® exam
+    note: 98th percentile of test takers
+  - value: '10'
+    label: AP® exams with a 5
+    note: The highest score possible
+  subjects_heading: Subjects where I earned a 5
+  groups:
+  - title: History & government
+    subjects:
+    - US History
+    - European History
+    - 'World History: Modern'
+    - US Government & Politics
+    note: A 5 on all three history exams
+  - title: Math & economics
+    subjects:
+    - Calculus AB
+    - Statistics
+    - Microeconomics
+    note: ''
+  - title: Science
+    subjects:
+    - Biology
+    - Environmental Science
+    note: National Champion, USA National Biology Exam, 2025
+  - title: English
+    subjects:
+    - English Language & Composition
+    note: ''
+  more: I also scored a 4 in Chemistry, Macroeconomics, English Literature, Music Theory, French and Chinese. Ask me if your student needs help with one of these.
 principles:
   heading: A few principles
   items:
@@ -199,3 +239,4 @@ contact:
   email_label: "Email:"
   line_label: "LINE:"
 footer: © 2026 Lucas Chi. Independent student consultant. Not affiliated with or endorsed by any university or program named here.
+trademark_note: SAT® and AP® are trademarks registered by the College Board, which is not affiliated with, and does not endorse, this website. ACT® is a registered trademark of its owner, which is not affiliated with, and does not endorse, this website.

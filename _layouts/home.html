@@ -68,6 +68,7 @@ body{margin:0;background:#121A2C}
 a{color:#D8B56A}a:hover{color:#ECCF8E}
 html{scroll-behavior:smooth}
 h1{text-wrap:balance}
+@media (max-width:720px){.nav{gap:14px 12px!important}.nav .in{order:1;letter-spacing:.03em}.nav .in[href="#why"]{display:none}.nav .cta{padding:7px 11px!important;font-size:16px}.nav::after{content:"";order:0;flex-basis:100%;height:0;margin-top:-14px}}
 .steps li{position:relative;padding:0 0 30px 30px;border-left:1px solid #D8B56A;margin-left:5px}
 @media (min-width:900px){.stick{position:sticky;top:48px;align-self:flex-start}}
 .steps li:last-child{padding-bottom:0}
@@ -83,14 +84,15 @@ h1{text-wrap:balance}
 <div style="font-family: 'EB Garamond', 'Noto Serif TC', Georgia, serif; color: #F2EBDC; background: #121A2C; font-size: {{ body_size }}; line-height: {{ lh }}">
 
 <header style="max-width: 1160px; margin: 0 auto; padding: 20px 32px; border-bottom: 1px solid #2A3550">
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 30px; font-variant: small-caps; letter-spacing: 0.1em; font-size: {{ nav_size }}">
+<nav aria-label="Main" class="nav" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 30px; font-variant: small-caps; letter-spacing: 0.1em; font-size: {{ nav_size }}">
 <a href="#top" style="flex-grow: 1; font-family: {{ hf }}; font-weight: 700; font-size: 26px; font-variant: normal; letter-spacing: 0.02em; color: #F2EBDC; text-decoration: none">Lucas Chi</a>
-<a href="#why" style="color: #F2EBDC; text-decoration: none">{{ t.nav.why | escape }}</a>
-{% if t.research.steps.size > 0 %}<a href="#research" style="color: #F2EBDC; text-decoration: none">{{ t.nav.research | escape }}</a>{% endif %}
-<a href="#services" style="color: #F2EBDC; text-decoration: none">{{ t.nav.services | escape }}</a>
-<a href="#about" style="color: #F2EBDC; text-decoration: none">{{ t.nav.about | escape }}</a>
+<a class="in" href="#why" style="color: #F2EBDC; text-decoration: none">{{ t.nav.why | escape }}</a>
+{% if t.research.steps.size > 0 %}<a class="in" href="#research" style="color: #F2EBDC; text-decoration: none">{{ t.nav.research | escape }}</a>{% endif %}
+<a class="in" href="#services" style="color: #F2EBDC; text-decoration: none">{{ t.nav.services | escape }}</a>
+{% if t.tutoring.scores.size > 0 %}<a class="in" href="#tutoring" style="color: #F2EBDC; text-decoration: none">{{ t.nav.tutoring | escape }}</a>{% endif %}
+<a class="in" href="#about" style="color: #F2EBDC; text-decoration: none">{{ t.nav.about | escape }}</a>
 <a href="{{ other_href }}" lang="{{ other_lang }}" style="color: #F2EBDC; text-decoration: none">{{ t.nav.language_switch | escape }}</a>
-<a href="{{ book_target }}" style="background: #D8B56A; color: #121A2C; text-decoration: none; padding: 8px 16px">{{ t.nav.button | escape }}</a>
+<a class="cta" href="{{ book_target }}" style="background: #D8B56A; color: #121A2C; text-decoration: none; padding: 8px 16px">{{ t.nav.button | escape }}</a>
 </nav>
 </header>
 
@@ -157,6 +159,24 @@ h1{text-wrap:balance}
 </div>
 </section>
 
+{% if t.tutoring.scores.size > 0 %}
+<section id="tutoring" style="background: #0D1322; border-bottom: 1px solid #2A3550">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 32px">
+<h2 style="margin: 0 0 14px; font-family: {{ hf }}; font-weight: 600; font-size: {{ h2 }}; text-align: center">{{ t.tutoring.heading | escape }}</h2>
+<p style="margin: 0 auto 44px; max-width: 680px; text-align: center; color: #E2DACA">{{ t.tutoring.intro | escape }}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; justify-content: center; border-top: 1px solid #D8B56A; border-bottom: 1px solid #D8B56A; padding: 34px 0">
+{% for sc in t.tutoring.scores %}<p style="margin: 0; flex: 1 1 220px; text-align: center"><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 76px; line-height: 1; font-variant-numeric: lining-nums; color: #D8B56A">{{ sc.value | escape }}</span><span style="display: block; margin-top: 8px; font-size: 20px; color: #F2EBDC">{{ sc.label | escape }}</span><span style="display: block; font-size: 16px; color: #B5AE9C">{{ sc.note | escape }}</span></p>
+{% endfor %}</div>
+<h3 style="margin: 48px 0 26px; font-family: {{ hf }}; font-weight: 600; font-size: {{ h3 }}; text-align: center">{{ t.tutoring.subjects_heading | escape }}</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 32px">
+{% for g in t.tutoring.groups %}<div style="padding-left: 18px; border-left: 1px solid #D8B56A"><h4 style="margin: 0 0 8px; font-weight: 400; font-size: 17px; letter-spacing: 0.04em; color: #D8B56A">{{ g.title | escape }}</h4><ul style="margin: 0; padding: 0; list-style: none; color: #F2EBDC">{% for x in g.subjects %}<li>{{ x | escape }}</li>{% endfor %}</ul>{% if g.note and g.note != "" %}<p style="margin: 8px 0 0; font-size: 16px; {{ note_style }} color: #B5AE9C">{{ g.note | escape }}</p>{% endif %}</div>
+{% endfor %}</div>
+{% if t.tutoring.more and t.tutoring.more != "" %}<p style="margin: 40px auto 0; max-width: 720px; text-align: center; font-size: 17px; color: #E2DACA">{{ t.tutoring.more | escape }}</p>{% endif %}
+{% if t.tutoring.button and t.tutoring.button != "" %}<p style="margin: 28px 0 0; text-align: center; font-variant: small-caps; letter-spacing: 0.08em; font-size: 19px"><a href="{{ book_target }}" style="display: inline-block; border: 1px solid #D8B56A; color: #F2EBDC; text-decoration: none; padding: 13px 24px">{{ t.tutoring.button | escape }}</a></p>{% endif %}
+</div>
+</section>
+{% endif %}
+
 <section aria-labelledby="principles" style="max-width: 1000px; margin: 0 auto; padding: 88px 32px">
 <h2 id="principles" style="margin: 0 0 36px; font-family: {{ hf }}; font-weight: 600; font-size: {{ h2 }}; text-align: center">{{ t.principles.heading | escape }}</h2>
 <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 26px 48px">
@@ -210,7 +230,7 @@ h1{text-wrap:balance}
 </div>
 {% endif %}
 </section>
-<footer style="max-width: 1160px; margin: 0 auto; padding: 22px 32px 34px; font-size: 15px; {{ note_style }} color: #B5AE9C">{{ t.footer | escape }}</footer>
+<footer style="max-width: 1160px; margin: 0 auto; padding: 22px 32px 34px; font-size: 15px; {{ note_style }} color: #B5AE9C">{{ t.footer | escape }}{% if t.trademark_note and t.trademark_note != "" %}<p style="margin: 10px 0 0; max-width: 900px; font-size: 14px; font-style: normal; color: #B5AE9C">{{ t.trademark_note | escape }}</p>{% endif %}</footer>
 </div>
 </body>
 </html>

@@ -5,6 +5,7 @@ nav:
   why: 為什麼選我
   research: 研究經歷
   services: 服務項目
+  tutoring: 課業輔導
   about: 關於我
   language_switch: English
   button: 免費諮詢
@@ -103,6 +104,45 @@ services:
       price: "$120，共 3 次"
     - name: 完整申請季
       price: "[價格]"
+tutoring:
+  heading: 課業與考試輔導
+  intro: 一對一輔導大學入學考試與高中進階課程，由剛考過同樣考試的人來教。除了課程內容，也會說明每項考試的評分方式。
+  button: 詢問課業輔導
+  scores:
+  - value: '35'
+    label: ACT® 考試
+    note: 第 99 百分位
+  - value: '1520'
+    label: SAT® 考試
+    note: 考生中第 98 百分位
+  - value: '10'
+    label: 科 AP® 考試獲得 5 分
+    note: 5 分為最高分
+  subjects_heading: 我獲得 5 分的科目
+  groups:
+  - title: 歷史與政治
+    subjects:
+    - 美國歷史
+    - 歐洲歷史
+    - 世界歷史：現代
+    - 美國政府與政治
+    note: 三科歷史考試全部 5 分
+  - title: 數學與經濟
+    subjects:
+    - 微積分 AB
+    - 統計學
+    - 個體經濟學
+    note: ''
+  - title: 科學
+    subjects:
+    - 生物
+    - 環境科學
+    note: 2025 年美國國家生物學測驗全國冠軍
+  - title: 英文
+    subjects:
+    - 英語語言與寫作
+    note: ''
+  more: 化學、總體經濟學、英語文學、音樂理論、法文與中文，我都獲得 4 分。若孩子需要這些科目的協助，也歡迎詢問。
 principles:
   heading: 我的原則
   items:
@@ -152,3 +192,4 @@ contact:
   email_label: Email：
   line_label: LINE：
 footer: © 2026 Lucas Chi。獨立學生顧問，與本頁提及的任何大學或計畫均無隸屬或背書關係。
+trademark_note: SAT® 與 AP® 為 College Board 的註冊商標，College Board 與本網站無隸屬關係，亦不為本網站背書。ACT® 為其所有人的註冊商標，該所有人與本網站無隸屬關係，亦不為本網站背書。

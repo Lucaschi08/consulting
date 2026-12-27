@@ -35,7 +35,7 @@ h1{text-wrap:balance}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";color:#D8B56A;font-size:1.2em;line-height:1}
 .faq details[open] summary::after{content:"\2212"}
-@media (max-width:640px){h1{font-size:38px!important}h2{font-size:30px!important}section>div,section,header{padding-left:20px!important;padding-right:20px!important}}
+@media (max-width:640px){.latin{display:none}h1{font-size:38px!important}h2{font-size:30px!important}section>div,section,header{padding-left:20px!important;padding-right:20px!important}}
 </style>
 </head>
 <body>
@@ -43,7 +43,7 @@ h1{text-wrap:balance}
 
 <header style="max-width: 1160px; margin: 0 auto; padding: 20px 32px; border-bottom: 1px solid #2A3550">
 <nav aria-label="Main" class="nav" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 30px; font-variant: small-caps; letter-spacing: 0.1em; font-size: {{ nav_size }}">
-<a href="{% if home == "" %}#top{% else %}{{ home }}{% endif %}" style="flex-grow: 1; font-family: {{ hf }}; font-weight: 700; font-size: 26px; font-variant: normal; letter-spacing: 0.02em; color: #F2EBDC; text-decoration: none">Lucas Chi</a>
+<a href="{% if home == "" %}#top{% else %}{{ home }}{% endif %}" style="flex-grow: 1; font-family: {{ hf }}; font-weight: 700; font-size: 26px; font-variant: normal; letter-spacing: 0.02em; color: #F2EBDC; text-decoration: none">{% if page.lang == "zh" %}紀爾方<span class="latin"> Lucas Chi</span>{% else %}Lucas Chi{% endif %}</a>
 <a class="in" href="{{ home }}#why" style="color: #F2EBDC; text-decoration: none">{{ t.nav.why | escape }}</a>
 {% if t.research.steps.size > 0 %}<a class="in" href="{{ home }}#research" style="color: #F2EBDC; text-decoration: none">{{ t.nav.research | escape }}</a>{% endif %}
 <a class="in" href="{{ home }}#services" style="color: #F2EBDC; text-decoration: none">{{ t.nav.services | escape }}</a>

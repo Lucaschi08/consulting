@@ -120,7 +120,7 @@ services:
       price: $600 for 12 sessions
 tutoring:
   heading: Tutoring
-  intro: One-on-one help with college entrance tests and advanced high school courses, from someone who took the same exams recently. We work on the material and on how each exam is scored.
+  intro: One-on-one help with college entrance tests and advanced high school courses, from someone who took the same exams recently. We work on the material and on how each exam is scored. I also help with TOEFL® and IELTS prep, with speaking, writing, reading and listening practice from a native English speaker.
   button: Ask about tutoring
   prices:
     - name: Single session
@@ -267,4 +267,4 @@ contact:
   email_label: "Email:"
   line_label: "LINE:"
 footer: © 2026 Lucas Chi. Independent student consultant. Not affiliated with or endorsed by any university or program named here.
-trademark_note: SAT® and AP® are trademarks registered by the College Board, which is not affiliated with, and does not endorse, this website. ACT® is a registered trademark of its owner, which is not affiliated with, and does not endorse, this website.
+trademark_note: SAT® and AP® are trademarks registered by the College Board, which is not affiliated with, and does not endorse, this website. ACT® is a registered trademark of its owner, which is not affiliated with, and does not endorse, this website. TOEFL® and IELTS are trademarks of their respective owners, which are not affiliated with, and do not endorse, this website.

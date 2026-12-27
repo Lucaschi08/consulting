@@ -5,6 +5,7 @@ meta:
     Berkeley student.
 nav:
   why: why me
+  research: research
   services: services
   about: about
   language_switch: 中文
@@ -59,6 +60,41 @@ why:
       text: >-
         Sessions in English or Mandarin, so parents and students can both take
         part. Evening and weekend times, shown in your own time zone.
+research:
+  heading: How I got into research
+  intro:
+  - 'I started the summer after 10th grade with one local program. By the time I began college, I had been accepted to five research programs and had done research at three UC campuses: Irvine, Los Angeles and Berkeley.'
+  - 'I help students plan a path like this around their own interests: which summer programs to apply to, how to write the applications, and how to approach a university lab.'
+  button: Ask me about summer programs
+  steps:
+  - when: Summer after 10th grade
+    title: Aspiring Scholars Directed Research Program
+    place: Fremont, California
+    text: Breast cancer research in a wet lab, where I learned cell culture and mass spectrometry.
+  - when: Summer after 10th grade
+    title: Math ExpLR Research Program
+    place: UC Irvine, Mathematics
+    text: Chosen from 144 applicants (15% accepted). I modeled how cells communicate in kidney cancer.
+  - when: 11th and 12th grade
+    title: UC Irvine research lab
+    place: Department of Pathology
+    text: Built a genomics pipeline to study how cells develop, and returned the next summer through senior year.
+  - when: 11th grade
+    title: ThinkNeuro
+    place: Neuroscience research internship
+    text: Analyzed research trends in neurodegenerative disease using R, and presented at a symposium.
+  - when: Summer after 11th grade
+    title: Guidepoint Cancer Research Program
+    place: Cancer genomics
+    text: Compared methods for cleaning up single-cell RNA data, and presented the results.
+  - when: 12th grade
+    title: NIH STEP-UP Program at UCLA
+    place: National Institutes of Health (NIDDK)
+    text: Studied the ethics of an algorithm for allocating donor kidneys, and presented at the UCLA symposium.
+  - when: Summer before college to now
+    title: UC Berkeley neuroscience lab
+    place: Adesnik Lab
+    text: Built an experimental setup from scratch, and still work in the lab as an undergraduate.
 services:
   heading: Services
   items:
@@ -67,7 +103,7 @@ services:
         Reach, target and likely schools, with a timeline for testing and
         deadlines.
     - title: Activities & research
-      text: Research programs, competitions and leadership that fit real interests.
+      text: Summer program applications, research, competitions and leadership that fit real interests.
     - title: Essay coaching
       text: UC PIQs and Common App essays. I coach; your student writes.
     - title: Parent consultation
@@ -162,4 +198,4 @@ contact:
   button: Book a time
   email_label: "Email:"
   line_label: "LINE:"
-footer: © 2026 Lucas Chi. Independent student consultant
+footer: © 2026 Lucas Chi. Independent student consultant. Not affiliated with or endorsed by any university or program named here.

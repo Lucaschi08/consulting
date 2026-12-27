@@ -3,6 +3,7 @@ meta:
   description: 由柏克萊加大學生提供的美國大學申請輔導，可用中文或英文溝通。
 nav:
   why: 為什麼選我
+  research: 研究經歷
   services: 服務項目
   about: 關於我
   language_switch: English
@@ -48,6 +49,41 @@ why:
       text: 高中時，我陸續在 UC Irvine、UCLA 和弗利蒙（Fremont）的研究計畫取得研究職位。我會帶孩子找到並爭取有意義的機會。
     - title: 用您家人習慣的語言溝通
       text: 可以用中文或英文進行，讓家長和學生都能一起參與。平日晚上與週末都有時段，並以您所在地的時區顯示。
+research:
+  heading: 我的研究之路
+  intro:
+  - 升 11 年級前的暑假，我從一個在地的研究計畫開始。到進大學之前，我錄取了五個研究計畫，並在三所加州大學校區做過研究：爾灣、洛杉磯與柏克萊。
+  - 我協助學生依照自己的興趣規劃這樣的路：該申請哪些暑期課程、申請資料怎麼寫，以及如何聯繫大學實驗室。
+  button: 詢問暑期研究計畫
+  steps:
+  - when: 10 年級升 11 年級暑假
+    title: Aspiring Scholars Directed Research Program
+    place: 加州弗利蒙（Fremont）
+    text: 在實驗室參與乳癌研究，學習細胞培養與質譜分析。
+  - when: 10 年級升 11 年級暑假
+    title: Math ExpLR 研究計畫
+    place: 加州大學爾灣分校（UC Irvine）數學系
+    text: 從 144 位申請者中獲選（錄取率 15%），以電腦模型研究腎臟癌細胞之間的溝通。
+  - when: 11 至 12 年級
+    title: UC Irvine 研究實驗室
+    place: 加州大學爾灣分校病理學系
+    text: 建立基因體分析流程，研究細胞如何發育，隔年暑假再回到實驗室，直到 12 年級。
+  - when: 11 年級
+    title: ThinkNeuro
+    place: 神經科學研究實習
+    text: 使用 R 分析神經退化性疾病的研究趨勢，並在研討會上發表。
+  - when: 11 年級升 12 年級暑假
+    title: Guidepoint 癌症研究計畫
+    place: 癌症基因體學
+    text: 比較單細胞 RNA 資料的校正方法，並發表研究結果。
+  - when: 12 年級
+    title: UCLA 的 NIH STEP-UP 計畫
+    place: 美國國家衛生研究院（NIDDK）
+    text: 研究腎臟移植分配演算法的倫理問題，並在 UCLA 研討會上發表。
+  - when: 大學入學前暑假至今
+    title: UC Berkeley 神經科學實驗室
+    place: Adesnik 實驗室
+    text: 從零打造實驗裝置，入學後仍持續在實驗室做研究。
 services:
   heading: 服務項目
   intro: 每位學生都從一次免費諮詢開始，之後可選擇單次諮詢或套裝方案。
@@ -55,7 +91,7 @@ services:
     - title: 選校策略與時程規劃
       text: 擬定夢幻校、目標校與保底校的平衡名單，並規劃考試、申請與截止日期的時程。
     - title: 課外活動與研究規劃
-      text: 打造有重點的個人背景：找到符合孩子真正興趣的研究計畫、競賽與領導機會。
+      text: 打造有重點的個人背景：找到符合孩子真正興趣的研究計畫、競賽與領導機會，並協助申請暑期課程。
     - title: 申請文書指導
       text: 協助發想與修改 UC 個人陳述（PIQ）及 Common App 文書。我負責指導，文章由學生自己寫。
     - title: 家長諮詢
@@ -115,4 +151,4 @@ contact:
   button: 預約時間
   email_label: Email：
   line_label: LINE：
-footer: © 2026 Lucas Chi。獨立學生顧問
+footer: © 2026 Lucas Chi。獨立學生顧問，與本頁提及的任何大學或計畫均無隸屬或背書關係。

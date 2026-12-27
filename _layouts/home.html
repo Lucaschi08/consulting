@@ -68,6 +68,10 @@ body{margin:0;background:#121A2C}
 a{color:#D8B56A}a:hover{color:#ECCF8E}
 html{scroll-behavior:smooth}
 h1{text-wrap:balance}
+.steps li{position:relative;padding:0 0 30px 30px;border-left:1px solid #D8B56A;margin-left:5px}
+@media (min-width:900px){.stick{position:sticky;top:48px;align-self:flex-start}}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:"";position:absolute;left:-6px;top:7px;width:11px;height:11px;border-radius:50%;background:#D8B56A;box-shadow:0 0 0 4px #18213A}
 .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 0}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";color:#D8B56A;font-size:1.2em;line-height:1}
@@ -82,6 +86,7 @@ h1{text-wrap:balance}
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 30px; font-variant: small-caps; letter-spacing: 0.1em; font-size: {{ nav_size }}">
 <a href="#top" style="flex-grow: 1; font-family: {{ hf }}; font-weight: 700; font-size: 26px; font-variant: normal; letter-spacing: 0.02em; color: #F2EBDC; text-decoration: none">Lucas Chi</a>
 <a href="#why" style="color: #F2EBDC; text-decoration: none">{{ t.nav.why | escape }}</a>
+{% if t.research.steps.size > 0 %}<a href="#research" style="color: #F2EBDC; text-decoration: none">{{ t.nav.research | escape }}</a>{% endif %}
 <a href="#services" style="color: #F2EBDC; text-decoration: none">{{ t.nav.services | escape }}</a>
 <a href="#about" style="color: #F2EBDC; text-decoration: none">{{ t.nav.about | escape }}</a>
 <a href="{{ other_href }}" lang="{{ other_lang }}" style="color: #F2EBDC; text-decoration: none">{{ t.nav.language_switch | escape }}</a>
@@ -125,6 +130,21 @@ h1{text-wrap:balance}
 {% for w in t.why.items %}<div style="flex: 1 1 280px"><p style="margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 64px; line-height: 0.85; color: #D8B56A">{{ romans[forloop.index0] }}</p><h3 style="margin: 0 0 8px; font-family: {{ hf }}; font-weight: 600; font-size: {{ h3 }}">{{ w.title | escape }}</h3><p style="margin: 0; color: #E2DACA">{{ w.text | escape }}</p></div>
 {% endfor %}</div>
 </section>
+
+{% if t.research.steps.size > 0 %}
+<section id="research" style="border-top: 1px solid #2A3550; background: #18213A">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 44px 72px">
+<div class="stick" style="flex: 1 1 320px">
+<h2 style="margin: 0 0 20px; font-family: {{ hf }}; font-weight: 600; font-size: {{ h2 }}; line-height: 1.15">{{ t.research.heading | escape }}</h2>
+{% for para in t.research.intro %}<p style="margin: 0 0 16px; color: #E2DACA">{{ para | escape }}</p>
+{% endfor %}{% if t.research.button and t.research.button != "" %}<p style="margin: 28px 0 0; font-variant: small-caps; letter-spacing: 0.08em; font-size: 19px"><a href="{{ book_target }}" style="display: inline-block; border: 1px solid #D8B56A; color: #F2EBDC; text-decoration: none; padding: 13px 24px">{{ t.research.button | escape }}</a></p>{% endif %}
+</div>
+<ol class="steps" style="flex: 1.5 1 440px; min-width: min(100%, 300px); margin: 0; padding: 0; list-style: none">
+{% for st in t.research.steps %}<li><p style="margin: 0 0 2px; font-size: 15px; letter-spacing: 0.06em; color: #D8B56A">{{ st.when | escape }}</p><h3 style="margin: 0; font-family: {{ hf }}; font-weight: 600; font-size: {{ h3 }}; line-height: 1.25">{{ st.title | escape }}</h3><p style="margin: 2px 0 6px; font-size: 16px; color: #B5AE9C">{{ st.place | escape }}</p><p style="margin: 0; font-size: 17px; color: #E2DACA">{{ st.text | escape }}</p></li>
+{% endfor %}</ol>
+</div>
+</section>
+{% endif %}
 
 <section id="services" style="background: #F2EBDC; color: #121A2C">
 <div style="max-width: 1160px; margin: 0 auto; padding: 88px 32px">

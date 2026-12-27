@@ -99,15 +99,20 @@ services:
       text: 用中文或英文清楚說明美國大學的錄取方式，留足時間回答每個問題。
   prices:
     - name: 單次諮詢
-      price: "$50 / 小時"
+      price: "$60 / 小時"
     - name: 文書套裝方案
-      price: "$120，共 3 次"
+      price: "$165，共 3 次"
     - name: 完整申請季
-      price: "[價格]"
+      price: "$600，共 12 次"
 tutoring:
   heading: 課業與考試輔導
   intro: 一對一輔導大學入學考試與高中進階課程，由剛考過同樣考試的人來教。除了課程內容，也會說明每項考試的評分方式。
   button: 詢問課業輔導
+  prices:
+    - name: 單次輔導
+      price: "$60 / 小時"
+    - name: 輔導套裝方案
+      price: "$275，共 5 次"
   scores:
   - value: '35'
     label: ACT® 考試

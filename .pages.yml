@@ -283,6 +283,21 @@ content:
     - name: more
       label: Line below the subjects
       type: text
+    - name: prices
+      label: Tutoring prices
+      type: object
+      fields:
+      - name: name
+        label: Package name
+        type: string
+      - name: price
+        label: Price
+        type: string
+        description: e.g. $60 / hour
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{name}: {price}'
   - name: principles
     label: Principles
     type: object
@@ -628,6 +643,21 @@ content:
     - name: more
       label: Line below the subjects
       type: text
+    - name: prices
+      label: Tutoring prices
+      type: object
+      fields:
+      - name: name
+        label: Package name
+        type: string
+      - name: price
+        label: Price
+        type: string
+        description: e.g. $60 / hour
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{name}: {price}'
   - name: principles
     label: Principles
     type: object

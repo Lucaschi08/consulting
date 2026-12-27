@@ -113,15 +113,20 @@ services:
         question.
   prices:
     - name: Single session
-      price: $50 / hour
+      price: $60 / hour
     - name: Essay package
-      price: $120 for 3 sessions
+      price: $165 for 3 sessions
     - name: Full cycle
-      price: "[YOUR PRICE]"
+      price: $600 for 12 sessions
 tutoring:
   heading: Tutoring
   intro: One-on-one help with college entrance tests and advanced high school courses, from someone who took the same exams recently. We work on the material and on how each exam is scored.
   button: Ask about tutoring
+  prices:
+    - name: Single session
+      price: $60 / hour
+    - name: Tutoring package
+      price: $275 for 5 sessions
   scores:
   - value: '35'
     label: ACT® exam

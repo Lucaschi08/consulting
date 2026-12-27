@@ -4,8 +4,8 @@
 {%- endcomment -%}
 {%- include setup.html -%}
 {% include top.html %}
-<section id="top" style="max-width: 1160px; margin: 0 auto; padding: 72px 32px 80px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start">
-<div style="flex: 999 1 540px; min-width: 0">
+<section id="top" style="max-width: 1160px; margin: 0 auto; padding: 72px 32px 80px; display: flex; flex-wrap: wrap; gap: 44px 48px; align-items: flex-start">
+<div style="flex: 999 1 420px; min-width: 0">
 <p style="margin: 0 0 18px; color: #D8B56A; {{ eyebrow_style }}">{{ a.hero.eyebrow | escape }}</p>
 <h1 style="margin: 0 0 28px; font-family: {{ hf }}; font-weight: 600; font-size: {% if page.lang == "zh" %}44px; line-height: 1.35{% else %}56px; line-height: 1.08{% endif %}">{{ a.hero.headline | escape | newline_to_br }}</h1>
 {% for para in a.hero.paragraphs %}<p style="margin: 0 0 18px; max-width: 640px; color: #E2DACA">{{ para | escape }}</p>

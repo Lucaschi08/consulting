@@ -172,7 +172,11 @@ h1{text-wrap:balance}
 {% for g in t.tutoring.groups %}<div style="padding-left: 18px; border-left: 1px solid #D8B56A"><h4 style="margin: 0 0 8px; font-weight: 400; font-size: 17px; letter-spacing: 0.04em; color: #D8B56A">{{ g.title | escape }}</h4><ul style="margin: 0; padding: 0; list-style: none; color: #F2EBDC">{% for x in g.subjects %}<li>{{ x | escape }}</li>{% endfor %}</ul>{% if g.note and g.note != "" %}<p style="margin: 8px 0 0; font-size: 16px; {{ note_style }} color: #B5AE9C">{{ g.note | escape }}</p>{% endif %}</div>
 {% endfor %}</div>
 {% if t.tutoring.more and t.tutoring.more != "" %}<p style="margin: 40px auto 0; max-width: 720px; text-align: center; font-size: 17px; color: #E2DACA">{{ t.tutoring.more | escape }}</p>{% endif %}
-{% if t.tutoring.prices.size > 0 %}<p style="margin: 24px 0 0; text-align: center; {{ note_style }} color: #D8B56A">{% for pr in t.tutoring.prices %}{{ pr.name | escape }} {{ pr.price | escape }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
+{% if t.tutoring.coursework.size > 0 %}<h3 style="margin: 52px 0 18px; font-family: {{ hf }}; font-weight: 600; font-size: {{ h3 }}; text-align: center">{{ t.tutoring.coursework_heading | escape }}</h3>
+<dl style="margin: 0 auto; max-width: 900px; border-bottom: 1px solid #2A3550">
+{% for g in t.tutoring.coursework %}<div style="display: flex; flex-wrap: wrap; gap: 2px 28px; padding: 12px 0; border-top: 1px solid #2A3550"><dt style="flex: 1 1 260px; font-size: 17px; color: #D8B56A">{{ g.title | escape }}</dt><dd style="margin: 0; flex: 2 1 420px; font-size: 17px; color: #F2EBDC">{{ g.courses | join: " · " | escape }}</dd></div>
+{% endfor %}</dl>{% endif %}
+{% if t.tutoring.prices.size > 0 %}<p style="margin: 36px 0 0; text-align: center; {{ note_style }} color: #D8B56A">{% for pr in t.tutoring.prices %}{{ pr.name | escape }} {{ pr.price | escape }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
 {% if t.tutoring.button and t.tutoring.button != "" %}<p style="margin: 28px 0 0; text-align: center; font-variant: small-caps; letter-spacing: 0.08em; font-size: 19px"><a href="{{ book_target }}" style="display: inline-block; border: 1px solid #D8B56A; color: #F2EBDC; text-decoration: none; padding: 13px 24px">{{ t.tutoring.button | escape }}</a></p>{% endif %}
 </div>
 </section>

@@ -283,6 +283,24 @@ content:
     - name: more
       label: Line below the subjects
       type: text
+    - name: coursework_heading
+      label: Heading above the coursework list
+      type: string
+    - name: coursework
+      label: Coursework list
+      type: object
+      fields:
+      - name: title
+        label: Group
+        type: string
+      - name: courses
+        label: Courses
+        type: string
+        list: true
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{title}'
     - name: prices
       label: Tutoring prices
       type: object
@@ -643,6 +661,24 @@ content:
     - name: more
       label: Line below the subjects
       type: text
+    - name: coursework_heading
+      label: Heading above the coursework list
+      type: string
+    - name: coursework
+      label: Coursework list
+      type: object
+      fields:
+      - name: title
+        label: Group
+        type: string
+      - name: courses
+        label: Courses
+        type: string
+        list: true
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{title}'
     - name: prices
       label: Tutoring prices
       type: object

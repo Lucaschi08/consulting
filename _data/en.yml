@@ -16,7 +16,7 @@ hero:
   headline_line1: Applying to US colleges?
   headline_line2: Learn from someone who just did it.
   intro: >-
-    I'm Lucas Chi, a Cognitive Science and Economics student at UC Berkeley. I
+    I'm Lucas Chi, a 4.0 student at UC Berkeley studying Cognitive Science and Economics. I
     help students build and write strong applications, in whichever language
     your family is most comfortable with.
   primary_button: Book a free 30-minute call
@@ -39,7 +39,7 @@ admitted:
       detail: San Diego
 credentials:
   - title: UC Berkeley
-    detail: Cognitive Science & Economics
+    detail: 4.0 GPA · Cognitive Science & Economics
   - title: Neuroscience research
     detail: Adesnik Lab · UC Irvine · UCLA
   - title: National Champion
@@ -128,6 +128,9 @@ tutoring:
     - name: Tutoring package
       price: $275 for 5 sessions
   scores:
+  - value: '4.0'
+    label: GPA at UC Berkeley
+    note: First semester, fall 2026
   - value: '35'
     label: ACT® exam
     note: 99th percentile
@@ -162,6 +165,33 @@ tutoring:
     - English Language & Composition
     note: ''
   more: I also scored a 4 in Chemistry, Macroeconomics, English Literature, Music Theory, French and Chinese. Ask me if your student needs help with one of these.
+  coursework_heading: More of my coursework
+  coursework:
+  - title: At UC Berkeley
+    courses:
+    - Neuroscience
+    - History of the International Economy
+  - title: College-level math & physics
+    courses:
+    - Calculus II
+    - Calculus III
+    - Differential Equations
+    - College Physics I
+  - title: Biology, chemistry & medicine
+    courses:
+    - Honors Chemistry
+    - Honors Human Body Systems
+    - Honors Medical Interventions
+  - title: Social sciences & humanities
+    courses:
+    - Linguistics
+    - Child Psychology
+    - Cultural Anthropology
+    - World Religions
+  - title: Languages & programming
+    courses:
+    - Honors French IV
+    - Ruby programming
 principles:
   heading: A few principles
   items:

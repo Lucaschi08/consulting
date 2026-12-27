@@ -13,7 +13,7 @@ hero:
   eyebrow: 美國大學申請輔導 · 中文 · English
   headline_line1: 申請美國大學？
   headline_line2: 讓剛走過這條路的人陪你準備。
-  intro: 我是 Lucas Chi，目前就讀加州大學柏克萊分校（UC Berkeley），主修認知科學與經濟學。我協助學生規劃、準備並寫出有力的申請資料，用全家最自在的語言溝通。
+  intro: 我是 Lucas Chi，目前就讀加州大學柏克萊分校（UC Berkeley），主修認知科學與經濟學，GPA 4.0。我協助學生規劃、準備並寫出有力的申請資料，用全家最自在的語言溝通。
   primary_button: 預約 30 分鐘免費諮詢
   secondary_button: 查看服務項目
 admitted:
@@ -34,7 +34,7 @@ admitted:
       detail: UC San Diego
 credentials:
   - title: 加州大學柏克萊分校
-    detail: 認知科學與經濟學
+    detail: GPA 4.0 · 認知科學與經濟學
   - title: 神經科學研究
     detail: Adesnik 實驗室 · UC Irvine · UCLA
   - title: 全國冠軍
@@ -114,6 +114,9 @@ tutoring:
     - name: 輔導套裝方案
       price: "$275，共 5 次"
   scores:
+  - value: '4.0'
+    label: UC Berkeley GPA
+    note: 2026 年秋季，大一第一學期
   - value: '35'
     label: ACT® 考試
     note: 第 99 百分位
@@ -148,6 +151,33 @@ tutoring:
     - 英語語言與寫作
     note: ''
   more: 化學、總體經濟學、英語文學、音樂理論、法文與中文，我都獲得 4 分。若孩子需要這些科目的協助，也歡迎詢問。
+  coursework_heading: 更多修過的課程
+  coursework:
+  - title: UC Berkeley 課程
+    courses:
+    - 神經科學
+    - 國際經濟史
+  - title: 大學程度數學與物理
+    courses:
+    - 微積分 II
+    - 微積分 III
+    - 微分方程
+    - 大學物理 I
+  - title: 生物、化學與醫學
+    courses:
+    - Honors 化學
+    - Honors 人體系統
+    - Honors 醫學介入
+  - title: 社會科學與人文
+    courses:
+    - 語言學
+    - 兒童心理學
+    - 文化人類學
+    - 世界宗教
+  - title: 語言與程式設計
+    courses:
+    - Honors 法文 IV
+    - Ruby 程式設計
 principles:
   heading: 我的原則
   items:

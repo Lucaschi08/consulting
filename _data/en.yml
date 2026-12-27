@@ -171,12 +171,6 @@ tutoring:
     courses:
     - Neuroscience
     - History of the International Economy
-  - title: College-level math & physics
-    courses:
-    - Calculus II
-    - Calculus III
-    - Differential Equations
-    - College Physics I
   - title: Biology, chemistry & medicine
     courses:
     - Honors Chemistry

@@ -1,0 +1,63 @@
+meta:
+  title: About Lucas Chi — College Admissions Guidance & Tutoring
+  description: >-
+    I'm Lucas, a UC Berkeley first-year and Cal High grad. I help high school
+    students with college essays, summer research programs and tutoring.
+hero:
+  eyebrow: About me
+  headline: I want to be the person I wished for in high school.
+  paragraphs:
+    - >-
+      Having just gone through college admissions myself, I know how
+      overwhelming it can get. In high school, I really wished there was someone
+      who could walk me through it step by step: help me find summer programs,
+      figure out what in my life was interesting enough to write about, or just
+      tell me if I was on the right track.
+    - Now I'd love to be that person for someone else.
+    - >-
+      I'm Lucas Chi, a Cal High grad (Class of 2026) and a first-year at UC
+      Berkeley, where I study Cognitive Science and Economics. I grew up in the
+      Bay Area in a family from Taiwan, and I speak English and Mandarin, with
+      conversational French.
+journey:
+  heading: What I did along the way
+  intro: I'm happy to share what worked, and what I'd do differently.
+  items:
+    - number: '5'
+      title: Research positions
+      text: >-
+        At UC Berkeley, UCLA, UC Irvine and more, including an NIH program.
+        Research has paid me more than $4,500 so far.
+    - number: '3'
+      title: Academic honors
+      list:
+        - National Champion, USA National Biology Exam, Varsity Division
+        - International History Olympiad qualifier
+        - USA Biology Olympiad, Honorable Mention
+    - number: '4'
+      title: Club presidencies
+      text: >-
+        Model UN, the History Club, the Science Bowl team and the California
+        Scholarship Federation. I trained delegates and ran history tutoring
+        and olympiad practice.
+    - number: 400+
+      title: Volunteer hours
+      text: >-
+        Including more than 1,500 patient interactions as a hospital volunteer.
+        I've also taught biology to K–8 students at the Lawrence Hall of
+        Science.
+help:
+  heading: How I can help
+  items:
+    - title: College essays
+      text: I help your student find their story and give honest feedback. They do all the writing.
+    - title: Summer research
+      text: Finding programs that fit, and putting together strong applications.
+    - title: Tutoring
+      text: History, biology, math, economics and English, plus entrance test prep.
+closing:
+  heading: I'd love to be a helping hand
+  text: >-
+    Start with a free 30-minute call. After that, a one-hour session is $60.
+    I'm flexible on length and what we work on, so feel free to ask.
+  button: Book a free call

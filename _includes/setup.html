@@ -1,0 +1,50 @@
+{%- comment -%}
+  Shared settings for every page: language, sizes, links and photo.
+  `lang` and `kind` come from the top of index.html, zh/index.html, about/index.html and zh/about/index.html.
+{%- endcomment -%}
+{%- assign t = site.data[page.lang] -%}
+{%- assign s = site.data.shared -%}
+{%- assign romans = "I,II,III,IV,V,VI,VII,VIII,IX,X" | split: "," -%}
+{%- if page.lang == "zh" -%}
+  {%- assign root = "../" -%}{%- assign html_lang = "zh-Hant" -%}
+  {%- assign other_href = "../" -%}{%- assign other_lang = "en" -%}
+  {%- assign page_url = site.site_address | append: "/zh/" -%}
+  {%- assign body_size = "18px" -%}{%- assign lh = "1.8" -%}
+  {%- assign h1 = "54px; line-height: 1.3; font-weight: 700" -%}{%- assign h2 = "40px" -%}
+  {%- assign h3 = "22px" -%}{%- assign svc_h3 = "21px" -%}{%- assign cred = "20px; font-weight: 600" -%}
+  {%- assign school = "20px" -%}{%- assign eyebrow_style = "letter-spacing: 0.06em" -%}{%- assign nav_size = "16px" -%}
+  {%- assign note_style = "" -%}
+{%- else -%}
+  {%- assign root = "" -%}{%- assign html_lang = "en" -%}
+  {%- assign other_href = "zh/" -%}{%- assign other_lang = "zh-Hant" -%}
+  {%- assign page_url = site.site_address | append: "/" -%}
+  {%- assign body_size = "20px" -%}{%- assign lh = "1.6" -%}
+  {%- assign h1 = "70px; line-height: 1.02; font-weight: 600" -%}{%- assign h2 = "50px" -%}
+  {%- assign h3 = "27px" -%}{%- assign svc_h3 = "26px" -%}{%- assign cred = "24px; font-weight: 700" -%}
+  {%- assign school = "25px" -%}{%- assign eyebrow_style = "font-style: italic" -%}{%- assign nav_size = "18px" -%}
+  {%- assign note_style = "font-style: italic;" -%}
+{%- endif -%}
+{%- assign photo = s.headshot | default: "images/headshot.jpg" -%}
+{%- assign first_char = photo | slice: 0 -%}
+{%- if first_char == "/" -%}{%- assign photo = photo | slice: 1, 1000 -%}{%- endif -%}
+{%- if photo contains "://" -%}{%- assign photo_src = photo -%}{%- else -%}{%- assign photo_src = root | append: photo -%}{%- endif -%}
+{%- if s.booking_link and s.booking_link != "" -%}{%- assign booking = s.booking_link -%}{%- else -%}{%- assign booking = "mailto:" | append: s.email | append: "?subject=Free%20consultation" -%}{%- endif -%}
+{%- assign hf = "'Cormorant Garamond', 'Noto Serif TC', Georgia, serif" -%}
+{%- assign calendly = false -%}
+{%- if s.booking_link contains "calendly.com" -%}
+  {%- assign calendly = true -%}
+  {%- if s.booking_link contains "?" -%}{%- assign sep = "&" -%}{%- else -%}{%- assign sep = "?" -%}{%- endif -%}
+  {%- assign calendly_url = s.booking_link | append: sep | append: "hide_gdpr_banner=1&background_color=fbf8f1&text_color=121a2c&primary_color=8a6a28" -%}
+  {%- assign book_target = "#book" -%}
+{%- else -%}
+  {%- assign book_target = "#contact" -%}
+{%- endif -%}
+{%- assign home = "" -%}{%- assign about_href = "about/" -%}
+{%- assign tab_title = t.meta.title -%}{%- assign tab_description = t.meta.description -%}{%- assign subpath = "" -%}
+{%- if page.kind == "about" -%}
+  {%- assign home = "../" -%}{%- assign about_href = "#top" -%}{%- assign subpath = "about/" -%}
+  {%- assign root = root | prepend: "../" -%}{%- assign page_url = page_url | append: "about/" -%}
+  {%- if page.lang == "zh" -%}{%- assign a = site.data.about_zh -%}{%- assign other_href = "../../about/" -%}{%- else -%}{%- assign a = site.data.about_en -%}{%- assign other_href = "../zh/about/" -%}{%- endif -%}
+  {%- assign tab_title = a.meta.title -%}{%- assign tab_description = a.meta.description -%}
+  {%- unless photo contains "://" -%}{%- assign photo_src = root | append: photo -%}{%- endunless -%}
+{%- endif -%}

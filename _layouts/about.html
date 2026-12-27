@@ -1,0 +1,47 @@
+{%- comment -%}
+  Design of the About page, for both languages. The words come from _data/about_en.yml or _data/about_zh.yml and _data/shared.yml.
+  Edit text in Pages CMS (app.pagescms.org); edit this file only to change the design.
+{%- endcomment -%}
+{%- include setup.html -%}
+{% include top.html %}
+<section id="top" style="max-width: 1160px; margin: 0 auto; padding: 72px 32px 80px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start">
+<div style="flex: 999 1 540px; min-width: 0">
+<p style="margin: 0 0 18px; color: #D8B56A; {{ eyebrow_style }}">{{ a.hero.eyebrow | escape }}</p>
+<h1 style="margin: 0 0 28px; font-family: {{ hf }}; font-weight: 600; font-size: {% if page.lang == "zh" %}44px; line-height: 1.35{% else %}56px; line-height: 1.08{% endif %}">{{ a.hero.headline | escape | newline_to_br }}</h1>
+{% for para in a.hero.paragraphs %}<p style="margin: 0 0 18px; max-width: 640px; color: #E2DACA">{{ para | escape }}</p>
+{% endfor %}</div>
+<img src="{{ photo_src }}" alt="{{ s.headshot_alt | default: 'Lucas Chi' | escape }}" width="800" height="1000" style="flex: 1 1 300px; max-width: 360px; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 2px solid #D8B56A; padding: 8px; background: #18213A; box-sizing: border-box; margin: 0 auto">
+</section>
+
+{% if a.journey.items.size > 0 %}<section id="journey" style="border-top: 1px solid #2A3550; background: #18213A">
+<div style="max-width: 1160px; margin: 0 auto; padding: 80px 32px">
+<h2 style="margin: 0 0 {% if a.journey.intro and a.journey.intro != "" %}12px{% else %}36px{% endif %}; font-family: {{ hf }}; font-weight: 600; font-size: {{ h2 }}; line-height: 1.15">{{ a.journey.heading | escape }}</h2>
+{% if a.journey.intro and a.journey.intro != "" %}<p style="margin: 0 0 36px; max-width: 640px; color: #E2DACA">{{ a.journey.intro | escape }}</p>{% endif %}
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 0 64px">
+{% for x in a.journey.items %}<div style="padding: 26px 0 30px; border-top: 1px solid #D8B56A"><p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 64px; line-height: 1; font-variant-numeric: lining-nums; color: #D8B56A">{{ x.number | escape }}</p><h3 style="margin: 6px 0 8px; font-family: {{ hf }}; font-weight: 600; font-size: {{ h3 }}; line-height: 1.25">{{ x.title | escape }}</h3>{% if x.text and x.text != "" %}<p style="margin: 0; font-size: 18px; color: #E2DACA">{{ x.text | escape }}</p>{% endif %}{% if x.list.size > 0 %}<ul style="margin: 0; padding: 0; list-style: none; font-size: 18px; color: #E2DACA">{% for y in x.list %}<li>{{ y | escape }}</li>{% endfor %}</ul>{% endif %}</div>
+{% endfor %}</div>
+</div>
+</section>{% endif %}
+
+{% if a.help.items.size > 0 %}<section id="help" style="background: #F2EBDC; color: #121A2C">
+<div style="max-width: 1160px; margin: 0 auto; padding: 80px 32px">
+<h2 style="margin: 0 0 36px; font-family: {{ hf }}; font-weight: 600; font-size: {{ h2 }}; line-height: 1.15">{{ a.help.heading | escape }}</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 48px">
+{% for x in a.help.items %}<div style="flex: 1 1 260px"><h3 style="margin: 0 0 8px; font-family: {{ hf }}; font-weight: 600; font-size: {{ svc_h3 }}">{{ x.title | escape }}</h3><p style="margin: 0; font-size: 18px">{{ x.text | escape }}</p></div>
+{% endfor %}</div>
+</div>
+</section>{% endif %}
+
+<section id="contact" style="background: #D8B56A; color: #121A2C">
+<div style="max-width: 1160px; margin: 0 auto; padding: 72px 32px; display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center">
+<div style="flex: 999 1 460px; min-width: 0">
+<h2 style="margin: 0 0 12px; font-family: {{ hf }}; font-weight: 700; font-size: {{ h2 }}; line-height: 1.15">{{ a.closing.heading | escape }}</h2>
+<p style="margin: 0; max-width: 620px">{{ a.closing.text | escape }}</p>
+</div>
+<div style="flex: 1 1 300px">
+<a href="{{ home }}{{ book_target }}" style="display: block; background: #121A2C; color: #F2EBDC; text-decoration: none; padding: 14px 22px; text-align: center; font-variant: small-caps; letter-spacing: 0.08em">{{ a.closing.button | escape }}</a>
+<p style="margin: 14px 0 0; font-size: 17px">{{ t.contact.email_label | escape }} <a href="mailto:{{ s.email | escape }}" style="color: #121A2C">{{ s.email | escape }}</a>{% if s.line_id and s.line_id != "" %}<br>{{ t.contact.line_label | escape }} {{ s.line_id | escape }}{% endif %}</p>
+</div>
+</div>
+</section>
+{% include bottom.html %}

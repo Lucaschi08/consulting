@@ -5,7 +5,7 @@ Lucas Chi's US college admissions guidance site, served by GitHub Pages.
 ## Editing text (no code)
 
 1. Go to https://app.pagescms.org and sign in with GitHub.
-2. Open **Lucaschi08/website**.
+2. Open **Lucaschi08/consulting**.
 3. Pick **English page**, **中文 page**, **About page (English)**, **About page (中文)**, or **Contact & photo (both languages)** in the sidebar.
 4. Change any field and click **Save**. The live site updates in about a minute.
 
